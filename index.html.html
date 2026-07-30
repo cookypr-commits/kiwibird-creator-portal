@@ -1,0 +1,44 @@
+<!DOCTYPE html><html><head><meta charset='utf-8'>
+<title>KIWIBIRD Creator Brief</title>
+<style>
+body{font-family:Arial,sans-serif;background:#f5f7fb;margin:0;color:#222}
+.hero{background:#0f172a;color:#fff;padding:48px}
+.container{max-width:1100px;margin:auto;padding:24px}
+.card{background:#fff;border-radius:14px;padding:20px;margin:18px 0;box-shadow:0 4px 12px rgba(0,0,0,.08)}
+h2{margin-top:0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+[contenteditable]{border:1px dashed #cbd5e1;padding:6px;border-radius:6px}
+button{padding:10px 16px;border:none;background:#2563eb;color:#fff;border-radius:8px;cursor:pointer}
+@media print{button{display:none}}
+</style>
+<script>
+function save(){localStorage.setItem('kbbrief',document.body.innerHTML);}
+window.onload=function(){let d=localStorage.getItem('kbbrief');if(d)document.body.innerHTML=d;}
+function printPDF(){window.print();}
+</script>
+</head><body>
+<div class='hero'>
+<h1 contenteditable>KIWIBIRD Creator Campaign Brief</h1>
+<p contenteditable>Portable Water Flosser C1 | USA TikTok Campaign</p>
+<button onclick='printPDF()'>Print / Save PDF</button>
+</div>
+<div class='container'>
+<div class='card'><h2>Campaign Goal</h2><div contenteditable>Create authentic TikTok videos that demonstrate how C1 fits naturally into daily routines and drives TikTok Shop conversions.</div></div>
+<div class='grid'>
+<div class='card'><h2>Deliverables</h2><ul contenteditable><li>1-3 TikTok Shop videos</li><li>Draft before posting</li><li>15-35 seconds</li></ul></div>
+<div class='card'><h2>Winning Structure</h2><ol contenteditable><li>Hook</li><li>Pain Point</li><li>Demo</li><li>Visual Proof</li><li>CTA</li></ol></div>
+</div>
+<div class='card'><h2>Hook Library</h2>
+<ul contenteditable>
+<li>I thought all water flossers were the same until...</li>
+<li>If you have braces, stop scrolling.</li>
+<li>This changed my nighttime routine.</li>
+<li>Nobody talks about this...</li>
+</ul></div>
+<div class='card'><h2>Shot Checklist</h2>
+<div contenteditable>☐ Show product in first 3 seconds<br>☐ Water stream close-up<br>☐ Travel portability<br>☐ Smile after use<br>☐ Clear CTA</div>
+</div>
+<div class='card'><h2>Do & Don't</h2>
+<div class='grid'><div contenteditable><b>DO</b><br>Authentic demo<br>Natural voiceover<br>Lifestyle setting</div><div contenteditable><b>DON'T</b><br>Medical claims<br>Overly scripted delivery<br>Hidden product shots</div></div>
+</div>
+</div>
+</body></html>
